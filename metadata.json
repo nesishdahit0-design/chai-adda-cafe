@@ -1,0 +1,6 @@
+{
+  "name": "Chai Adda Café",
+  "description": "Modern artisanal café website for Chai Adda Café in Gurugram, India — featuring digital menu, shopping cart, table reservations, special offers, gallery, reviews, user accounts, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
